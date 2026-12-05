@@ -1,0 +1,73 @@
+PASS tests/engine.test.js
+  Module 1 - extractTicket / readTicketsFile
+    ✓ flattens the nested example from the brief (2 ms)
+    ✓ never throws on null (1 ms)
+    ✓ never throws on undefined
+    ✓ never throws on "text" (1 ms)
+    ✓ never throws on 42
+    ✓ never throws on [] (1 ms)
+    ✓ never throws on {}
+    ✓ a missing file or bad JSON returns an error instead of crashing
+  Module 2 - policy functions
+    ✓ assignPriority: the exercise example
+    ✓ routeSummary matches the exercise's expected output
+    ✓ Safety beats a high payment amount (2 ms)
+    ✓ assignPriority returns null for unknown categories (1 ms)
+    ✓ assignSupportTeam Safety (2 ms)
+    ✓ assignSupportTeam Payment
+    ✓ assignSupportTeam Account
+    ✓ assignSupportTeam Trip (1 ms)
+    ✓ assignSupportTeam Technical
+    ✓ assignSupportTeam Other
+    ✓ calculateSLA Critical (4 ms)
+    ✓ calculateSLA High (1 ms)
+    ✓ calculateSLA Medium
+    ✓ calculateSLA Low
+    ✓ calculateSLA Urgent
+    ✓ calculateSLA null
+    ✓ validateTicket reports every problem, not just the first
+    ✓ history is optional but must be a non-negative number when given (1 ms)
+  Policy 3 - checkEscalation
+    ✓ no conditions -> not escalated
+    ✓ the brief's example: High + 4 contacts + 3h gives BOTH reasons, Resolution Specialist first
+    ✓ Critical escalations are immediate and listed first (1 ms)
+    ✓ missing history counts as 0 (3 ms)
+  Policy engine - the brief's data tables
+    ✓ reproduces Table 3 (ticket resolution) for T101-T105 (1 ms)
+    ✓ T106 is a duplicate open ticket of T101 - it is linked, which is why Table 3 has no row for it (1 ms)
+    ✓ Module 3: the T201 conflict keeps Safety Operations as owner and records both reasons
+  processBatch behaviour
+    ✓ results come back in input order even though decisions are made oldest-first (1 ms)
+    ✓ existing open tickets from outside the batch are honoured (2 ms)
+    ✓ non-array input returns an empty list (1 ms)
+    ✓ a ticket never links to itself
+  Module 2 - additional coding challenges
+    ✓ 1. critical tickets
+    ✓ 2. more than three previous contacts (1 ms)
+    ✓ 3. group by team
+    ✓ 4. open tickets by priority
+    ✓ 5. missing mandatory fields (1 ms)
+    ✓ 6. duplicate ids are reported and removable
+    ✓ 7. sort by priority then oldest first (10 ms)
+  Scenario files TC01-TC15 (tests/inputs vs tests/expected)
+    ✓ TC01 Safety issue -> Critical
+    ✓ TC02 Payment discrepancy of 3500 -> High
+    ✓ TC03 General technical issue -> Low
+    ✓ TC04 More than three previous contacts -> escalation (1 ms)
+    ✓ TC05 Missing ticket category -> manual review
+    ✓ TC06 Duplicate ticket ID -> identified
+    ✓ TC07 Critical issue with multiple escalation conditions -> precedence
+    ✓ TC08 Unknown issue category -> manual review
+    ✓ TC09 Zero or negative amount -> validate input
+    ✓ TC10 Null user information -> handled without failure (1 ms)
+    ✓ TC11 Boundary: payment of exactly 2000 is NOT high value
+    ✓ TC12 Boundary: unresolved exactly 2h does not escalate, 2.5h does
+    ✓ TC13 Duplicate open ticket -> linked, not re-routed
+    ✓ TC14 Driver account lock-out is High; rider account issue is Medium
+    ✓ TC15 Messy but valid input (case, spaces) is normalised; closed ticket is skipped
+
+Test Suites: 1 passed, 1 total
+Tests:       59 passed, 59 total
+Snapshots:   0 total
+Time:        0.564 s, estimated 1 s
+Ran all test suites.

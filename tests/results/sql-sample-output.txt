@@ -1,0 +1,92 @@
+=== Exercise 1: Ticket volume by issue category ===
+ issue_category | total_tickets 
+----------------+---------------
+ Payment        |             2
+ Account        |             1
+ Safety         |             1
+ Technical      |             1
+ Trip           |             1
+(5 rows)
+
+=== Exercise 2a: Priority distribution ===
+       priority        | ticket_count | percentage 
+-----------------------+--------------+------------
+ Critical              |            1 |      16.67
+ High                  |            2 |      33.33
+ Medium                |            1 |      16.67
+ Low                   |            1 |      16.67
+ Other / Not Processed |            1 |      16.67
+(5 rows)
+
+=== Exercise 2b: Why are tickets "Other / Not Processed"? (the investigation) ===
+    disposition     | tickets | first_examples 
+--------------------+---------+----------------
+ LINKED_TO_EXISTING |       1 | {T106}
+(1 row)
+
+=== Exercise 3: Escalation analysis ===
+ total_escalated | routed_tickets | pct_of_routed | pct_of_all_tickets | escalated_repeated_contacts | escalated_high_priority_unresolved | escalated_critical | with_multiple_reasons | rule_mismatches 
+-----------------+----------------+---------------+--------------------+-----------------------------+------------------------------------+--------------------+-----------------------+-----------------
+               3 |              5 |         60.00 |              50.00 |                           1 |                                  2 |                  1 |                     1 |               0
+(1 row)
+
+=== Exercise 4a: SLA compliance (overall) ===
+ eligible_resolved | within_sla | sla_compliance_pct 
+-------------------+------------+--------------------
+                 5 |          5 |             100.00
+(1 row)
+
+=== Exercise 4b: SLA compliance by priority ===
+ priority | sla_minutes | eligible_resolved | within_sla | sla_compliance_pct | avg_resolution_minutes 
+----------+-------------+-------------------+------------+--------------------+------------------------
+ Critical |          15 |                 1 |          1 |             100.00 |                   12.0
+ High     |         120 |                 2 |          2 |             100.00 |                  100.0
+ Medium   |         480 |                 1 |          1 |             100.00 |                  300.0
+ Low      |        1440 |                 1 |          1 |             100.00 |                  600.0
+(4 rows)
+
+=== Exercise 4c: SLA compliance by team ===
+   assigned_team   | eligible_resolved | sla_compliance_pct 
+-------------------+-------------------+--------------------
+ Account Support   |                 1 |             100.00
+ Payments Support  |                 1 |             100.00
+ Safety Operations |                 1 |             100.00
+ Technical Support |                 1 |             100.00
+ Trip Support      |                 1 |             100.00
+(5 rows)
+
+=== Exercise 5a: Users with MORE THAN 3 contacts for the same issue (GROUP BY / HAVING) ===
+ user_id | issue_category | tickets_raised | contacts_for_issue 
+---------+----------------+----------------+--------------------
+ U101    | Payment        |              2 |                  4
+(1 row)
+
+=== Exercise 5b: Repeat-contact severity bands with ranking (CTE + window functions + CASE WHEN) ===
+ issue_category |     band     | user_issues | repeat_users_in_category 
+----------------+--------------+-------------+--------------------------
+ Payment        | Elevated (4) |           1 |                        1
+(1 row)
+
+=== Exercise 5c: Worst repeat-contact case in each category (window function) ===
+ issue_category | user_id | contacts | tickets_raised 
+----------------+---------+----------+----------------
+ Payment        | U101    |        4 |              2
+(1 row)
+
+=== Exercise 6a: Before vs after automation (the brief's hypothetical figures) ===
+            metric            |  unit   | before_value | after_value | improvement_pct |  result  
+------------------------------+---------+--------------+-------------+-----------------+----------
+ Average assignment time      | minutes |           15 |           2 |           86.67 | Improved
+ Manual routing percentage    | %       |          100 |          20 |           80.00 | Improved
+ Tickets requiring escalation | %       |           25 |          18 |           28.00 | Improved
+ Average resolution time      | minutes |          180 |         130 |           27.78 | Improved
+(4 rows)
+
+=== Exercise 6b: Reality check - what the engine actually achieved on this dataset ===
+            metric            |  unit   | baseline | target | measured 
+------------------------------+---------+----------+--------+----------
+ Manual routing percentage    | %       |      100 |     20 |     0.00
+ Average resolution time      | minutes |      180 |    130 |   222.40
+ Tickets requiring escalation | %       |       25 |     18 |    60.00
+(3 rows)
+

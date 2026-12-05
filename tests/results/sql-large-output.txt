@@ -1,0 +1,130 @@
+=== Exercise 1: Ticket volume by issue category ===
+ issue_category | total_tickets 
+----------------+---------------
+ Payment        |            97
+ Trip           |            75
+ Technical      |            56
+ Account        |            49
+ Safety         |            19
+ (missing)      |             2
+ Billing        |             1
+ Refund         |             1
+(8 rows)
+
+=== Exercise 2a: Priority distribution ===
+       priority        | ticket_count | percentage 
+-----------------------+--------------+------------
+ Critical              |           18 |       6.00
+ High                  |           39 |      13.00
+ Medium                |          156 |      52.00
+ Low                   |           50 |      16.67
+ Other / Not Processed |           37 |      12.33
+(5 rows)
+
+=== Exercise 2b: Why are tickets "Other / Not Processed"? (the investigation) ===
+    disposition     | tickets |       first_examples       
+--------------------+---------+----------------------------
+ LINKED_TO_EXISTING |      24 | {T106,T144,T152,T177,T191}
+ MANUAL_REVIEW      |       8 | {T150,T151,T220,T221,T300}
+ SKIPPED_NOT_OPEN   |       5 | {T140,T234,T294,T331,T374}
+(3 rows)
+
+=== Exercise 3: Escalation analysis ===
+ total_escalated | routed_tickets | pct_of_routed | pct_of_all_tickets | escalated_repeated_contacts | escalated_high_priority_unresolved | escalated_critical | with_multiple_reasons | rule_mismatches 
+-----------------+----------------+---------------+--------------------+-----------------------------+------------------------------------+--------------------+-----------------------+-----------------
+              72 |            263 |         27.38 |              24.00 |                          42 |                                 22 |                 18 |                    10 |               0
+(1 row)
+
+=== Exercise 4a: SLA compliance (overall) ===
+ eligible_resolved | within_sla | sla_compliance_pct 
+-------------------+------------+--------------------
+               221 |        189 |              85.52
+(1 row)
+
+=== Exercise 4b: SLA compliance by priority ===
+ priority | sla_minutes | eligible_resolved | within_sla | sla_compliance_pct | avg_resolution_minutes 
+----------+-------------+-------------------+------------+--------------------+------------------------
+ Critical |          15 |                15 |         14 |              93.33 |                   10.1
+ High     |         120 |                31 |         23 |              74.19 |                   97.5
+ Medium   |         480 |               130 |        110 |              84.62 |                  382.1
+ Low      |        1440 |                45 |         42 |              93.33 |                  949.1
+(4 rows)
+
+=== Exercise 4c: SLA compliance by team ===
+   assigned_team   | eligible_resolved | sla_compliance_pct 
+-------------------+-------------------+--------------------
+ Account Support   |                36 |              77.78
+ Trip Support      |                55 |              81.82
+ Payments Support  |                70 |              85.71
+ Safety Operations |                15 |              93.33
+ Technical Support |                45 |              93.33
+(5 rows)
+
+=== Exercise 5a: Users with MORE THAN 3 contacts for the same issue (GROUP BY / HAVING) ===
+ user_id | issue_category | tickets_raised | contacts_for_issue 
+---------+----------------+----------------+--------------------
+ U1042   | Payment        |              1 |                  6
+ U1142   | Trip           |              1 |                  6
+ U1186   | Technical      |              1 |                  6
+ U1244   | Account        |              1 |                  6
+ U1366   | Payment        |              1 |                  6
+ U1006   | Payment        |              2 |                  5
+ U1027   | Trip           |              2 |                  5
+ U1091   | Technical      |              2 |                  5
+ U1361   | Payment        |              2 |                  5
+ U1011   | Safety         |              1 |                  5
+ U1088   | Account        |              1 |                  5
+ U1088   | Technical      |              1 |                  5
+ U1164   | Trip           |              1 |                  5
+ U1168   | Safety         |              1 |                  5
+ U1172   | Technical      |              1 |                  5
+(15 rows)
+
+=== Exercise 5b: Repeat-contact severity bands with ranking (CTE + window functions + CASE WHEN) ===
+ issue_category |     band     | user_issues | repeat_users_in_category 
+----------------+--------------+-------------+--------------------------
+ Account        | Elevated (4) |           1 |                        6
+ Account        | High (5)     |           4 |                        6
+ Account        | Severe (6+)  |           1 |                        6
+ Billing        | Elevated (4) |           1 |                        1
+ Payment        | Elevated (4) |           5 |                       14
+ Payment        | High (5)     |           7 |                       14
+ Payment        | Severe (6+)  |           2 |                       14
+ Safety         | Elevated (4) |           4 |                        8
+ Safety         | High (5)     |           4 |                        8
+ Technical      | Elevated (4) |           5 |                        9
+ Technical      | High (5)     |           3 |                        9
+ Technical      | Severe (6+)  |           1 |                        9
+ Trip           | Elevated (4) |           4 |                       10
+ Trip           | High (5)     |           5 |                       10
+ Trip           | Severe (6+)  |           1 |                       10
+(15 rows)
+
+=== Exercise 5c: Worst repeat-contact case in each category (window function) ===
+ issue_category | user_id | contacts | tickets_raised 
+----------------+---------+----------+----------------
+ Account        | U1244   |        6 |              1
+ Billing        | U1202   |        4 |              1
+ Payment        | U1042   |        6 |              1
+ Safety         | U1011   |        5 |              1
+ Technical      | U1186   |        6 |              1
+ Trip           | U1142   |        6 |              1
+(6 rows)
+
+=== Exercise 6a: Before vs after automation (the brief's hypothetical figures) ===
+            metric            |  unit   | before_value | after_value | improvement_pct |  result  
+------------------------------+---------+--------------+-------------+-----------------+----------
+ Average assignment time      | minutes |           15 |           2 |           86.67 | Improved
+ Manual routing percentage    | %       |          100 |          20 |           80.00 | Improved
+ Tickets requiring escalation | %       |           25 |          18 |           28.00 | Improved
+ Average resolution time      | minutes |          180 |         130 |           27.78 | Improved
+(4 rows)
+
+=== Exercise 6b: Reality check - what the engine actually achieved on this dataset ===
+            metric            |  unit   | baseline | target | measured 
+------------------------------+---------+----------+--------+----------
+ Manual routing percentage    | %       |      100 |     20 |     2.67
+ Average resolution time      | minutes |      180 |    130 |   432.37
+ Tickets requiring escalation | %       |       25 |     18 |    27.38
+(3 rows)
+
