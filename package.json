@@ -1,0 +1,23 @@
+{
+  "name": "ticket-routing-engine",
+  "version": "1.0.0",
+  "description": "Automated Support Ticket Prioritisation & Routing Engine (training project, simulated business case)",
+  "main": "src/engine.js",
+  "scripts": {
+    "test": "jest",
+    "scenarios": "node tests/runScenarios.js",
+    "demo": "node src/demo.js",
+    "generate": "node scripts/generateDataset.js",
+    "load": "node src/loadTickets.js",
+    "route": "node src/runEngine.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
