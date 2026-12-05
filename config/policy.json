@@ -1,0 +1,27 @@
+{
+  "_comment": "Business thresholds and lookup tables. Change policy here, not in the code.",
+  "categories": ["Safety", "Payment", "Account", "Trip", "Technical"],
+  "userTypes": ["Driver", "Rider"],
+  "openStatus": "Open",
+  "knownStatuses": ["Open", "Pending", "Resolved", "Closed"],
+  "teamByCategory": {
+    "Safety": "Safety Operations",
+    "Payment": "Payments Support",
+    "Account": "Account Support",
+    "Trip": "Trip Support",
+    "Technical": "Technical Support"
+  },
+  "priorityRank": { "Critical": 1, "High": 2, "Medium": 3, "Low": 4 },
+  "slaMinutes": { "Critical": 15, "High": 120, "Medium": 480, "Low": 1440 },
+  "thresholds": {
+    "highValuePaymentAmount": 2000,
+    "highPriorityUnresolvedHours": 2,
+    "repeatContactLimit": 3
+  },
+  "escalationTargets": {
+    "criticalPriority": "Senior Support",
+    "highPriorityUnresolved": "Senior Support",
+    "repeatedContacts": "Resolution Specialist"
+  },
+  "manualReviewTeam": "Manual Review"
+}
