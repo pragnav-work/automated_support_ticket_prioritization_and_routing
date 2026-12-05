@@ -1,0 +1,11 @@
+{
+  "name": "Unknown issue category -> manual review",
+  "expected": [
+    {
+      "disposition": "MANUAL_REVIEW",
+      "manualReviewReasons": [
+        "UNKNOWN_CATEGORY"
+      ]
+    }
+  ]
+}

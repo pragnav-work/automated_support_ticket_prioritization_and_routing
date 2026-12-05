@@ -1,0 +1,13 @@
+{
+  "name": "Driver account lock-out is High; rider account issue is Medium",
+  "expected": [
+    {
+      "priority": "High",
+      "assignedTeam": "Account Support"
+    },
+    {
+      "priority": "Medium",
+      "assignedTeam": "Account Support"
+    }
+  ]
+}

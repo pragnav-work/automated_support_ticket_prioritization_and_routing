@@ -1,0 +1,13 @@
+{
+  "name": "Boundary: payment of exactly 2000 is NOT high value",
+  "expected": [
+    {
+      "priority": "Medium",
+      "sla": 480
+    },
+    {
+      "priority": "High",
+      "sla": 120
+    }
+  ]
+}

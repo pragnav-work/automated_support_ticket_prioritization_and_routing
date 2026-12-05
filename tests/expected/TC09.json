@@ -1,0 +1,29 @@
+{
+  "name": "Zero or negative amount -> validate input",
+  "expected": [
+    {
+      "disposition": "MANUAL_REVIEW",
+      "manualReviewReasons": [
+        "ZERO_PAYMENT_AMOUNT"
+      ]
+    },
+    {
+      "disposition": "MANUAL_REVIEW",
+      "manualReviewReasons": [
+        "NEGATIVE_AMOUNT"
+      ]
+    },
+    {
+      "disposition": "MANUAL_REVIEW",
+      "manualReviewReasons": [
+        "NEGATIVE_AMOUNT"
+      ]
+    },
+    {
+      "disposition": "MANUAL_REVIEW",
+      "manualReviewReasons": [
+        "INVALID_AMOUNT"
+      ]
+    }
+  ]
+}

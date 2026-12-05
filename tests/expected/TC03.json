@@ -1,0 +1,12 @@
+{
+  "name": "General technical issue -> Low",
+  "expected": [
+    {
+      "disposition": "ROUTED",
+      "priority": "Low",
+      "sla": 1440,
+      "assignedTeam": "Technical Support",
+      "escalationCodes": []
+    }
+  ]
+}

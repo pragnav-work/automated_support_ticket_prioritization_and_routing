@@ -1,0 +1,15 @@
+{
+  "name": "Duplicate ticket ID -> identified",
+  "expected": [
+    {
+      "disposition": "ROUTED",
+      "priority": "Low"
+    },
+    {
+      "disposition": "DUPLICATE_ID",
+      "manualReviewReasons": [
+        "DUPLICATE_TICKET_ID"
+      ]
+    }
+  ]
+}

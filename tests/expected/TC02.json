@@ -1,0 +1,12 @@
+{
+  "name": "Payment discrepancy of 3500 -> High",
+  "expected": [
+    {
+      "disposition": "ROUTED",
+      "priority": "High",
+      "sla": 120,
+      "assignedTeam": "Payments Support",
+      "escalationCodes": []
+    }
+  ]
+}

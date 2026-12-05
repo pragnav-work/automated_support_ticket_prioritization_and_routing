@@ -1,0 +1,25 @@
+{
+  "name": "Null user information -> handled without failure",
+  "expected": [
+    {
+      "disposition": "MANUAL_REVIEW",
+      "manualReviewReasons": [
+        "MISSING_USER_ID",
+        "MISSING_USER_TYPE"
+      ]
+    },
+    {
+      "disposition": "MANUAL_REVIEW",
+      "manualReviewReasons": [
+        "MISSING_USER_ID",
+        "MISSING_USER_TYPE"
+      ]
+    },
+    {
+      "disposition": "MANUAL_REVIEW"
+    },
+    {
+      "disposition": "MANUAL_REVIEW"
+    }
+  ]
+}

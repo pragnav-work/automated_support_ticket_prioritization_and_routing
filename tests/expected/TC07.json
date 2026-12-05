@@ -1,0 +1,20 @@
+{
+  "name": "Critical issue with multiple escalation conditions -> precedence",
+  "expected": [
+    {
+      "disposition": "ROUTED",
+      "priority": "Critical",
+      "sla": 15,
+      "assignedTeam": "Safety Operations",
+      "escalationCodes": [
+        "CRITICAL_PRIORITY",
+        "REPEATED_CONTACTS"
+      ],
+      "escalateTo": [
+        "Senior Support",
+        "Resolution Specialist"
+      ],
+      "immediate": true
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "ticket_id": "TC06-A",
+    "user": {
+      "user_id": "U1",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "test"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:00:00"
+  },
+  {
+    "ticket_id": "TC06-A",
+    "user": {
+      "user_id": "U2",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 50,
+      "description": "test"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:00:00"
+  }
+]

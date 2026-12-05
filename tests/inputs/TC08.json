@@ -1,0 +1,21 @@
+[
+  {
+    "ticket_id": "TC08-A",
+    "user": {
+      "user_id": "UC08-A",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Billing",
+      "amount": 100,
+      "description": "test"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:00:00"
+  }
+]

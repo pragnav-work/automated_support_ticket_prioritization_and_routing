@@ -1,0 +1,14 @@
+{
+  "name": "Safety issue -> Critical",
+  "expected": [
+    {
+      "disposition": "ROUTED",
+      "priority": "Critical",
+      "sla": 15,
+      "assignedTeam": "Safety Operations",
+      "escalationCodes": [
+        "CRITICAL_PRIORITY"
+      ]
+    }
+  ]
+}
