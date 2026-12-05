@@ -1,0 +1,20 @@
+[
+  {
+    "ticket_id": "T201",
+    "user": {
+      "user_id": "U201",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 5000,
+      "description": "spec example"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 4
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:00:00"
+  }
+]

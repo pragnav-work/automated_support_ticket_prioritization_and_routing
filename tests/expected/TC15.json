@@ -1,0 +1,13 @@
+{
+  "name": "Messy but valid input (case, spaces) is normalised; closed ticket is skipped",
+  "expected": [
+    {
+      "disposition": "ROUTED",
+      "priority": "High",
+      "assignedTeam": "Payments Support"
+    },
+    {
+      "disposition": "SKIPPED_NOT_OPEN"
+    }
+  ]
+}

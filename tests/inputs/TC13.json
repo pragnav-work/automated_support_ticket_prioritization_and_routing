@@ -1,0 +1,59 @@
+[
+  {
+    "ticket_id": "TC13-A",
+    "user": {
+      "user_id": "U7",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3500,
+      "description": "test"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:00:00"
+  },
+  {
+    "ticket_id": "TC13-B",
+    "user": {
+      "user_id": "U7",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "test"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T11:00:00"
+  },
+  {
+    "ticket_id": "TC13-C",
+    "user": {
+      "user_id": "U7",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "test"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T12:00:00"
+  }
+]

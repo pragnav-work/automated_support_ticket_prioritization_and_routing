@@ -1,0 +1,42 @@
+[
+  {
+    "ticket_id": "TC04-A",
+    "user": {
+      "user_id": "UC04-A",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "test",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:00:00"
+  },
+  {
+    "ticket_id": "TC04-B",
+    "user": {
+      "user_id": "UC04-B",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "test",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:00:00"
+  }
+]

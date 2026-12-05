@@ -1,0 +1,15 @@
+{
+  "name": "Boundary: unresolved exactly 2h does not escalate, 2.5h does",
+  "expected": [
+    {
+      "priority": "High",
+      "escalationCodes": []
+    },
+    {
+      "priority": "High",
+      "escalationCodes": [
+        "HIGH_PRIORITY_UNRESOLVED"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+[
+  {
+    "ticket_id": "TC02-A",
+    "user": {
+      "user_id": "UC02-A",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3500,
+      "description": "test"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:00:00"
+  }
+]

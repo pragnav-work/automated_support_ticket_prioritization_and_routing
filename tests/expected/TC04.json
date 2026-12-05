@@ -1,0 +1,20 @@
+{
+  "name": "More than three previous contacts -> escalation",
+  "expected": [
+    {
+      "disposition": "ROUTED",
+      "priority": "Medium",
+      "escalationCodes": [
+        "REPEATED_CONTACTS"
+      ],
+      "escalateTo": [
+        "Resolution Specialist"
+      ]
+    },
+    {
+      "disposition": "ROUTED",
+      "priority": "Medium",
+      "escalationCodes": []
+    }
+  ]
+}
