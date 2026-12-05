@@ -1,0 +1,5827 @@
+[
+  {
+    "ticket_id": "T101",
+    "user": {
+      "user_id": "U101",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3500,
+      "description": "Incorrect fare deduction"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 3,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:00:00"
+  },
+  {
+    "ticket_id": "T102",
+    "user": {
+      "user_id": "U102",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Driver took a longer route",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T10:30:00"
+  },
+  {
+    "ticket_id": "T103",
+    "user": {
+      "user_id": "U103",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Passenger behaved aggressively"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T11:00:00"
+  },
+  {
+    "ticket_id": "T104",
+    "user": {
+      "user_id": "U104",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "App freezes on the payment screen"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T11:30:00"
+  },
+  {
+    "ticket_id": "T105",
+    "user": {
+      "user_id": "U105",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Cannot log in to driver account",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T12:00:00"
+  },
+  {
+    "ticket_id": "T106",
+    "user": {
+      "user_id": "U101",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 2500,
+      "description": "Another fare deduction problem"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T13:00:00"
+  },
+  {
+    "ticket_id": "T107",
+    "user": {
+      "user_id": "U1124",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T13:24:00"
+  },
+  {
+    "ticket_id": "T108",
+    "user": {
+      "user_id": "U1018",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1200,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T13:43:00"
+  },
+  {
+    "ticket_id": "T109",
+    "user": {
+      "user_id": "U1369",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T14:05:00"
+  },
+  {
+    "ticket_id": "T110",
+    "user": {
+      "user_id": "U1307",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T14:44:00"
+  },
+  {
+    "ticket_id": "T111",
+    "user": {
+      "user_id": "U1368",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T15:03:00"
+  },
+  {
+    "ticket_id": "T112",
+    "user": {
+      "user_id": "U1271",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T15:42:00"
+  },
+  {
+    "ticket_id": "T113",
+    "user": {
+      "user_id": "U1333",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T16:21:00"
+  },
+  {
+    "ticket_id": "T114",
+    "user": {
+      "user_id": "U1240",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T16:54:00"
+  },
+  {
+    "ticket_id": "T115",
+    "user": {
+      "user_id": "U1150",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T17:34:00"
+  },
+  {
+    "ticket_id": "T116",
+    "user": {
+      "user_id": "U1194",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 7,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T17:49:00"
+  },
+  {
+    "ticket_id": "T117",
+    "user": {
+      "user_id": "U1094",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T18:26:00"
+  },
+  {
+    "ticket_id": "T118",
+    "user": {
+      "user_id": "U1011",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 2,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T19:00:00"
+  },
+  {
+    "ticket_id": "T119",
+    "user": {
+      "user_id": "U1367",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T19:35:00"
+  },
+  {
+    "ticket_id": "T120",
+    "user": {
+      "user_id": "U1129",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T19:51:00"
+  },
+  {
+    "ticket_id": "T121",
+    "user": {
+      "user_id": "U1221",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T20:02:00"
+  },
+  {
+    "ticket_id": "T122",
+    "user": {
+      "user_id": "U1361",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T20:17:00"
+  },
+  {
+    "ticket_id": "T123",
+    "user": {
+      "user_id": "U1300",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T20:46:00"
+  },
+  {
+    "ticket_id": "T124",
+    "user": {
+      "user_id": "U1327",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T21:00:00"
+  },
+  {
+    "ticket_id": "T125",
+    "user": {
+      "user_id": "U1036",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T21:38:00"
+  },
+  {
+    "ticket_id": "T126",
+    "user": {
+      "user_id": "U1233",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 3,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T22:03:00"
+  },
+  {
+    "ticket_id": "T127",
+    "user": {
+      "user_id": "U1135",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 400,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T22:17:00"
+  },
+  {
+    "ticket_id": "T128",
+    "user": {
+      "user_id": "U1185",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T22:40:00"
+  },
+  {
+    "ticket_id": "T129",
+    "user": {
+      "user_id": "U1088",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T22:53:00"
+  },
+  {
+    "ticket_id": "T130",
+    "user": {
+      "user_id": "U1158",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T23:11:00"
+  },
+  {
+    "ticket_id": "T131",
+    "user": {
+      "user_id": "U1209",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T23:34:00"
+  },
+  {
+    "ticket_id": "T132",
+    "user": {
+      "user_id": "U1137",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T23:47:00"
+  },
+  {
+    "ticket_id": "T133",
+    "user": {
+      "user_id": "U1236",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 300,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-20T23:58:00"
+  },
+  {
+    "ticket_id": "T134",
+    "user": {
+      "user_id": "U1222",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T00:24:00"
+  },
+  {
+    "ticket_id": "T135",
+    "user": {
+      "user_id": "U1324",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T00:58:00"
+  },
+  {
+    "ticket_id": "T136",
+    "user": {
+      "user_id": "U1202",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 5800,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T01:29:00"
+  },
+  {
+    "ticket_id": "T137",
+    "user": {
+      "user_id": "U1380",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 7,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T02:01:00"
+  },
+  {
+    "ticket_id": "T138",
+    "user": {
+      "user_id": "U1126",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T02:16:00"
+  },
+  {
+    "ticket_id": "T139",
+    "user": {
+      "user_id": "U1105",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1750,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T02:54:00"
+  },
+  {
+    "ticket_id": "T140",
+    "user": {
+      "user_id": "U1133",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 6,
+      "previous_escalations": 2
+    },
+    "status": "Closed",
+    "created_at": "2026-11-21T03:30:00"
+  },
+  {
+    "ticket_id": "T141",
+    "user": {
+      "user_id": "U1053",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T03:55:00"
+  },
+  {
+    "ticket_id": "T142",
+    "user": {
+      "user_id": "U1168",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T04:15:00"
+  },
+  {
+    "ticket_id": "T143",
+    "user": {
+      "user_id": "U1378",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T04:55:00"
+  },
+  {
+    "ticket_id": "T144",
+    "user": {
+      "user_id": "U1221",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T05:08:00"
+  },
+  {
+    "ticket_id": "T145",
+    "user": {
+      "user_id": "U1238",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T05:22:00"
+  },
+  {
+    "ticket_id": "T146",
+    "user": {
+      "user_id": "U1150",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T05:40:00"
+  },
+  {
+    "ticket_id": "T147",
+    "user": {
+      "user_id": "U1217",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 150,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T05:52:00"
+  },
+  {
+    "ticket_id": "T148",
+    "user": {
+      "user_id": "U1250",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T06:03:00"
+  },
+  {
+    "ticket_id": "T149",
+    "user": {
+      "user_id": "U1033",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T06:28:00"
+  },
+  {
+    "ticket_id": "T150",
+    "user": {
+      "user_id": "U1064",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "amount": 150,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T07:01:00"
+  },
+  {
+    "ticket_id": "T151",
+    "user": {
+      "user_id": "U1202",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Billing",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 2,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T07:29:00"
+  },
+  {
+    "ticket_id": "T152",
+    "user": {
+      "user_id": "U1217",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1350,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T07:46:00"
+  },
+  {
+    "ticket_id": "T153",
+    "user": {
+      "user_id": "U1073",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T08:09:00"
+  },
+  {
+    "ticket_id": "T154",
+    "user": {
+      "user_id": "U1170",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T08:19:00"
+  },
+  {
+    "ticket_id": "T155",
+    "user": {
+      "user_id": "U1140",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T08:40:00"
+  },
+  {
+    "ticket_id": "T156",
+    "user": {
+      "user_id": "U1124",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 350,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T09:11:00"
+  },
+  {
+    "ticket_id": "T157",
+    "user": {
+      "user_id": "U1199",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T09:23:00"
+  },
+  {
+    "ticket_id": "T158",
+    "user": {
+      "user_id": "U1294",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T09:35:00"
+  },
+  {
+    "ticket_id": "T159",
+    "user": {
+      "user_id": "U1023",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 5,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T09:57:00"
+  },
+  {
+    "ticket_id": "T160",
+    "user": {
+      "user_id": "U1186",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 6,
+      "unresolved_hours": 4,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T10:07:00"
+  },
+  {
+    "ticket_id": "T161",
+    "user": {
+      "user_id": "U1169",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T10:40:00"
+  },
+  {
+    "ticket_id": "T162",
+    "user": {
+      "user_id": "U1209",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T11:02:00"
+  },
+  {
+    "ticket_id": "T163",
+    "user": {
+      "user_id": "U1164",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1950,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T11:12:00"
+  },
+  {
+    "ticket_id": "T164",
+    "user": {
+      "user_id": "U1122",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T11:44:00"
+  },
+  {
+    "ticket_id": "T165",
+    "user": {
+      "user_id": "U1088",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 8,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T12:24:00"
+  },
+  {
+    "ticket_id": "T166",
+    "user": {
+      "user_id": "U1338",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 150,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T13:02:00"
+  },
+  {
+    "ticket_id": "T167",
+    "user": {
+      "user_id": "U1170",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3050,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T13:24:00"
+  },
+  {
+    "ticket_id": "T168",
+    "user": {
+      "user_id": "U1292",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 3,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T13:53:00"
+  },
+  {
+    "ticket_id": "T169",
+    "user": {
+      "user_id": "U1380",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 400,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T14:05:00"
+  },
+  {
+    "ticket_id": "T170",
+    "user": {
+      "user_id": "U1296",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T14:42:00"
+  },
+  {
+    "ticket_id": "T171",
+    "user": {
+      "user_id": "U1176",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T15:14:00"
+  },
+  {
+    "ticket_id": "T172",
+    "user": {
+      "user_id": "U1381",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T15:47:00"
+  },
+  {
+    "ticket_id": "T173",
+    "user": {
+      "user_id": "U1234",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1450,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T15:57:00"
+  },
+  {
+    "ticket_id": "T174",
+    "user": {
+      "user_id": "U1128",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 150,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T16:19:00"
+  },
+  {
+    "ticket_id": "T175",
+    "user": {
+      "user_id": "U1387",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T16:55:00"
+  },
+  {
+    "ticket_id": "T176",
+    "user": {
+      "user_id": "U1113",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1800,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T17:07:00"
+  },
+  {
+    "ticket_id": "T177",
+    "user": {
+      "user_id": "U1380",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T17:22:00"
+  },
+  {
+    "ticket_id": "T178",
+    "user": {
+      "user_id": "U1372",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T17:48:00"
+  },
+  {
+    "ticket_id": "T179",
+    "user": {
+      "user_id": "U1382",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 5400,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T18:28:00"
+  },
+  {
+    "ticket_id": "T180",
+    "user": {
+      "user_id": "U1091",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T19:07:00"
+  },
+  {
+    "ticket_id": "T181",
+    "user": {
+      "user_id": "U1300",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3450,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 4,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T19:25:00"
+  },
+  {
+    "ticket_id": "T182",
+    "user": {
+      "user_id": "U1080",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 4800,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T20:05:00"
+  },
+  {
+    "ticket_id": "T183",
+    "user": {
+      "user_id": "U1235",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T20:22:00"
+  },
+  {
+    "ticket_id": "T184",
+    "user": {
+      "user_id": "U1290",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 150,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T21:01:00"
+  },
+  {
+    "ticket_id": "T185",
+    "user": {
+      "user_id": "U1053",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 4,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T21:13:00"
+  },
+  {
+    "ticket_id": "T186",
+    "user": {
+      "user_id": "U1172",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 4,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T21:46:00"
+  },
+  {
+    "ticket_id": "T187",
+    "user": {
+      "user_id": "U1142",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 6,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T21:58:00"
+  },
+  {
+    "ticket_id": "T188",
+    "user": {
+      "user_id": "U1140",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T22:24:00"
+  },
+  {
+    "ticket_id": "T189",
+    "user": {
+      "user_id": "U1392",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T22:52:00"
+  },
+  {
+    "ticket_id": "T190",
+    "user": {
+      "user_id": "U1379",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T23:27:00"
+  },
+  {
+    "ticket_id": "T191",
+    "user": {
+      "user_id": "U1381",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-21T23:45:00"
+  },
+  {
+    "ticket_id": "T192",
+    "user": {
+      "user_id": "U1117",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T00:18:00"
+  },
+  {
+    "ticket_id": "T193",
+    "user": {
+      "user_id": "U1006",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 3,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T00:34:00"
+  },
+  {
+    "ticket_id": "T194",
+    "user": {
+      "user_id": "U1056",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T00:55:00"
+  },
+  {
+    "ticket_id": "T195",
+    "user": {
+      "user_id": "U1003",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T01:27:00"
+  },
+  {
+    "ticket_id": "T196",
+    "user": {
+      "user_id": "U1341",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T01:53:00"
+  },
+  {
+    "ticket_id": "T197",
+    "user": {
+      "user_id": "U1108",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T02:16:00"
+  },
+  {
+    "ticket_id": "T198",
+    "user": {
+      "user_id": "U1326",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 6,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T02:42:00"
+  },
+  {
+    "ticket_id": "T199",
+    "user": {
+      "user_id": "U1056",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T03:05:00"
+  },
+  {
+    "ticket_id": "T200",
+    "user": {
+      "user_id": "U1256",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 3,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T03:24:00"
+  },
+  {
+    "ticket_id": "T201",
+    "user": {
+      "user_id": "U1055",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T03:35:00"
+  },
+  {
+    "ticket_id": "T202",
+    "user": {
+      "user_id": "U1087",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1150,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T04:02:00"
+  },
+  {
+    "ticket_id": "T203",
+    "user": {
+      "user_id": "U1313",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T04:16:00"
+  },
+  {
+    "ticket_id": "T204",
+    "user": {
+      "user_id": "U1243",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T04:47:00"
+  },
+  {
+    "ticket_id": "T205",
+    "user": {
+      "user_id": "U1091",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 0,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T05:14:00"
+  },
+  {
+    "ticket_id": "T206",
+    "user": {
+      "user_id": "U1366",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T05:36:00"
+  },
+  {
+    "ticket_id": "T207",
+    "user": {
+      "user_id": "U1158",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T06:05:00"
+  },
+  {
+    "ticket_id": "T208",
+    "user": {
+      "user_id": "U1190",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 4,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T06:20:00"
+  },
+  {
+    "ticket_id": "T209",
+    "user": {
+      "user_id": "U1012",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3400,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T06:57:00"
+  },
+  {
+    "ticket_id": "T210",
+    "user": {
+      "user_id": "U1002",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T07:24:00"
+  },
+  {
+    "ticket_id": "T211",
+    "user": {
+      "user_id": "U1168",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T07:51:00"
+  },
+  {
+    "ticket_id": "T212",
+    "user": {
+      "user_id": "U1367",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T08:15:00"
+  },
+  {
+    "ticket_id": "T213",
+    "user": {
+      "user_id": "U1113",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T08:32:00"
+  },
+  {
+    "ticket_id": "T214",
+    "user": {
+      "user_id": "U1278",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T09:12:00"
+  },
+  {
+    "ticket_id": "T215",
+    "user": {
+      "user_id": "U1062",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T09:36:00"
+  },
+  {
+    "ticket_id": "T216",
+    "user": {
+      "user_id": "U1196",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 0,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T10:09:00"
+  },
+  {
+    "ticket_id": "T217",
+    "user": {
+      "user_id": "U1207",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 450,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T10:24:00"
+  },
+  {
+    "ticket_id": "T218",
+    "user": {
+      "user_id": "U1227",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T10:57:00"
+  },
+  {
+    "ticket_id": "T219",
+    "user": {
+      "user_id": "U1096",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T11:33:00"
+  },
+  {
+    "ticket_id": "T220",
+    "user": {
+      "user_id": "U1365",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T11:59:00"
+  },
+  {
+    "ticket_id": "T221",
+    "user": {
+      "user_id": "U1229",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": null,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T12:12:00"
+  },
+  {
+    "ticket_id": "T222",
+    "user": {
+      "user_id": "U1070",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T12:45:00"
+  },
+  {
+    "ticket_id": "T223",
+    "user": {
+      "user_id": "U1120",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T13:06:00"
+  },
+  {
+    "ticket_id": "T224",
+    "user": {
+      "user_id": "U1240",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T13:17:00"
+  },
+  {
+    "ticket_id": "T225",
+    "user": {
+      "user_id": "U1255",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T13:53:00"
+  },
+  {
+    "ticket_id": "T226",
+    "user": {
+      "user_id": "U1009",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T14:10:00"
+  },
+  {
+    "ticket_id": "T227",
+    "user": {
+      "user_id": "U1190",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 4850,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T14:49:00"
+  },
+  {
+    "ticket_id": "T228",
+    "user": {
+      "user_id": "U1165",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T15:06:00"
+  },
+  {
+    "ticket_id": "T229",
+    "user": {
+      "user_id": "U1153",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T15:46:00"
+  },
+  {
+    "ticket_id": "T230",
+    "user": {
+      "user_id": "U1334",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T16:25:00"
+  },
+  {
+    "ticket_id": "T231",
+    "user": {
+      "user_id": "U1027",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T16:40:00"
+  },
+  {
+    "ticket_id": "T232",
+    "user": {
+      "user_id": "U1254",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T17:00:00"
+  },
+  {
+    "ticket_id": "T233",
+    "user": {
+      "user_id": "U1154",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T17:18:00"
+  },
+  {
+    "ticket_id": "T234",
+    "user": {
+      "user_id": "U1072",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 550,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Closed",
+    "created_at": "2026-11-22T17:55:00"
+  },
+  {
+    "ticket_id": "T235",
+    "user": {
+      "user_id": "U1369",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T18:25:00"
+  },
+  {
+    "ticket_id": "T236",
+    "user": {
+      "user_id": "U1282",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 900,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T18:58:00"
+  },
+  {
+    "ticket_id": "T237",
+    "user": {
+      "user_id": "U1249",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T19:32:00"
+  },
+  {
+    "ticket_id": "T238",
+    "user": {
+      "user_id": "U1323",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T19:52:00"
+  },
+  {
+    "ticket_id": "T239",
+    "user": {
+      "user_id": "U1362",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T20:29:00"
+  },
+  {
+    "ticket_id": "T240",
+    "user": {
+      "user_id": "U1138",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T20:54:00"
+  },
+  {
+    "ticket_id": "T241",
+    "user": {
+      "user_id": "U1351",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T21:08:00"
+  },
+  {
+    "ticket_id": "T242",
+    "user": {
+      "user_id": "U1185",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T21:21:00"
+  },
+  {
+    "ticket_id": "T243",
+    "user": {
+      "user_id": "U1140",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T21:48:00"
+  },
+  {
+    "ticket_id": "T244",
+    "user": {
+      "user_id": "U1117",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T22:23:00"
+  },
+  {
+    "ticket_id": "T245",
+    "user": {
+      "user_id": "U1297",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T22:38:00"
+  },
+  {
+    "ticket_id": "T246",
+    "user": {
+      "user_id": "U1259",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1300,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T22:50:00"
+  },
+  {
+    "ticket_id": "T247",
+    "user": {
+      "user_id": "U1290",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T23:05:00"
+  },
+  {
+    "ticket_id": "T248",
+    "user": {
+      "user_id": "U1164",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T23:33:00"
+  },
+  {
+    "ticket_id": "T249",
+    "user": {
+      "user_id": "U1374",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-22T23:55:00"
+  },
+  {
+    "ticket_id": "T250",
+    "user": {
+      "user_id": "U1376",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3850,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T00:10:00"
+  },
+  {
+    "ticket_id": "T251",
+    "user": {
+      "user_id": "U1217",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T00:46:00"
+  },
+  {
+    "ticket_id": "T252",
+    "user": {
+      "user_id": "U1363",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1550,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T01:03:00"
+  },
+  {
+    "ticket_id": "T253",
+    "user": {
+      "user_id": "U1090",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T01:30:00"
+  },
+  {
+    "ticket_id": "T254",
+    "user": {
+      "user_id": "U1035",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T02:07:00"
+  },
+  {
+    "ticket_id": "T255",
+    "user": {
+      "user_id": "U1042",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 6,
+      "unresolved_hours": 5,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T02:21:00"
+  },
+  {
+    "ticket_id": "T256",
+    "user": {
+      "user_id": "U1320",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T02:39:00"
+  },
+  {
+    "ticket_id": "T257",
+    "user": {
+      "user_id": "U1161",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T03:15:00"
+  },
+  {
+    "ticket_id": "T258",
+    "user": {
+      "user_id": "U1201",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T03:38:00"
+  },
+  {
+    "ticket_id": "T259",
+    "user": {
+      "user_id": "U1080",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T04:08:00"
+  },
+  {
+    "ticket_id": "T260",
+    "user": {
+      "user_id": "U1224",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T04:40:00"
+  },
+  {
+    "ticket_id": "T261",
+    "user": {
+      "user_id": "U1186",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T05:16:00"
+  },
+  {
+    "ticket_id": "T262",
+    "user": {
+      "user_id": "U1058",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 200,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T05:52:00"
+  },
+  {
+    "ticket_id": "T263",
+    "user": {
+      "user_id": "U1052",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3900,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T06:20:00"
+  },
+  {
+    "ticket_id": "T264",
+    "user": {
+      "user_id": "U1370",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T06:54:00"
+  },
+  {
+    "ticket_id": "T265",
+    "user": {
+      "user_id": "U1210",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T07:34:00"
+  },
+  {
+    "ticket_id": "T266",
+    "user": {
+      "user_id": "U1290",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 800,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T07:53:00"
+  },
+  {
+    "ticket_id": "T267",
+    "user": {
+      "user_id": "U1006",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 300,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T08:25:00"
+  },
+  {
+    "ticket_id": "T268",
+    "user": {
+      "user_id": "U1015",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1150,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T08:38:00"
+  },
+  {
+    "ticket_id": "T269",
+    "user": {
+      "user_id": "U1033",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 4800,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T09:00:00"
+  },
+  {
+    "ticket_id": "T270",
+    "user": {
+      "user_id": "U1390",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 2,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T09:22:00"
+  },
+  {
+    "ticket_id": "T271",
+    "user": {
+      "user_id": "U1060",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 500,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T09:57:00"
+  },
+  {
+    "ticket_id": "T272",
+    "user": {
+      "user_id": "U1149",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T10:20:00"
+  },
+  {
+    "ticket_id": "T273",
+    "user": {
+      "user_id": "U1217",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T10:46:00"
+  },
+  {
+    "ticket_id": "T274",
+    "user": {
+      "user_id": "U1153",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T11:04:00"
+  },
+  {
+    "ticket_id": "T275",
+    "user": {
+      "user_id": "U1022",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T11:43:00"
+  },
+  {
+    "ticket_id": "T276",
+    "user": {
+      "user_id": "U1020",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 5400,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T12:11:00"
+  },
+  {
+    "ticket_id": "T277",
+    "user": {
+      "user_id": "U1395",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 4,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T12:21:00"
+  },
+  {
+    "ticket_id": "T278",
+    "user": {
+      "user_id": "U1165",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 250,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T12:39:00"
+  },
+  {
+    "ticket_id": "T279",
+    "user": {
+      "user_id": "U1054",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T13:17:00"
+  },
+  {
+    "ticket_id": "T280",
+    "user": {
+      "user_id": "U1096",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3950,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T13:40:00"
+  },
+  {
+    "ticket_id": "T281",
+    "user": {
+      "user_id": "U1359",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T14:07:00"
+  },
+  {
+    "ticket_id": "T282",
+    "user": {
+      "user_id": "U1242",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T14:47:00"
+  },
+  {
+    "ticket_id": "T283",
+    "user": {
+      "user_id": "U1337",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T15:06:00"
+  },
+  {
+    "ticket_id": "T284",
+    "user": {
+      "user_id": "U1179",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T15:36:00"
+  },
+  {
+    "ticket_id": "T285",
+    "user": {
+      "user_id": "U1108",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T16:05:00"
+  },
+  {
+    "ticket_id": "T286",
+    "user": {
+      "user_id": "U1066",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T16:39:00"
+  },
+  {
+    "ticket_id": "T287",
+    "user": {
+      "user_id": "U1260",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T16:49:00"
+  },
+  {
+    "ticket_id": "T288",
+    "user": {
+      "user_id": "U1337",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T17:19:00"
+  },
+  {
+    "ticket_id": "T289",
+    "user": {
+      "user_id": "U1302",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 7,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T17:41:00"
+  },
+  {
+    "ticket_id": "T290",
+    "user": {
+      "user_id": "U1302",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T18:06:00"
+  },
+  {
+    "ticket_id": "T291",
+    "user": {
+      "user_id": "U1213",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T18:20:00"
+  },
+  {
+    "ticket_id": "T292",
+    "user": {
+      "user_id": "U1199",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T18:58:00"
+  },
+  {
+    "ticket_id": "T293",
+    "user": {
+      "user_id": "U1208",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 250,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T19:22:00"
+  },
+  {
+    "ticket_id": "T294",
+    "user": {
+      "user_id": "U1039",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 0,
+      "previous_escalations": 1
+    },
+    "status": "Closed",
+    "created_at": "2026-11-23T19:45:00"
+  },
+  {
+    "ticket_id": "T295",
+    "user": {
+      "user_id": "U1074",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1250,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T20:10:00"
+  },
+  {
+    "ticket_id": "T296",
+    "user": {
+      "user_id": "U1305",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T20:25:00"
+  },
+  {
+    "ticket_id": "T297",
+    "user": {
+      "user_id": "U1321",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T21:01:00"
+  },
+  {
+    "ticket_id": "T298",
+    "user": {
+      "user_id": "U1155",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T21:12:00"
+  },
+  {
+    "ticket_id": "T299",
+    "user": {
+      "user_id": "U1059",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T21:34:00"
+  },
+  {
+    "ticket_id": "T300",
+    "user": {
+      "user_id": "U1306",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "amount": 400,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T21:59:00"
+  },
+  {
+    "ticket_id": "T301",
+    "user": {
+      "user_id": "U1252",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Refund",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 7,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T22:32:00"
+  },
+  {
+    "ticket_id": "T302",
+    "user": {
+      "user_id": "U1158",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T23:07:00"
+  },
+  {
+    "ticket_id": "T303",
+    "user": {
+      "user_id": "U1384",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 6050,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T23:41:00"
+  },
+  {
+    "ticket_id": "T304",
+    "user": {
+      "user_id": "U1028",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 2050,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-23T23:54:00"
+  },
+  {
+    "ticket_id": "T305",
+    "user": {
+      "user_id": "U1215",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T00:08:00"
+  },
+  {
+    "ticket_id": "T306",
+    "user": {
+      "user_id": "U1004",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T00:33:00"
+  },
+  {
+    "ticket_id": "T307",
+    "user": {
+      "user_id": "U1283",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1500,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T01:05:00"
+  },
+  {
+    "ticket_id": "T308",
+    "user": {
+      "user_id": "U1380",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T01:29:00"
+  },
+  {
+    "ticket_id": "T309",
+    "user": {
+      "user_id": "U1221",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T01:42:00"
+  },
+  {
+    "ticket_id": "T310",
+    "user": {
+      "user_id": "U1315",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 8,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T02:04:00"
+  },
+  {
+    "ticket_id": "T311",
+    "user": {
+      "user_id": "U1060",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T02:43:00"
+  },
+  {
+    "ticket_id": "T312",
+    "user": {
+      "user_id": "U1091",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T02:57:00"
+  },
+  {
+    "ticket_id": "T313",
+    "user": {
+      "user_id": "U1329",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 700,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T03:22:00"
+  },
+  {
+    "ticket_id": "T314",
+    "user": {
+      "user_id": "U1311",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 2450,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T03:59:00"
+  },
+  {
+    "ticket_id": "T315",
+    "user": {
+      "user_id": "U1064",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1900,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T04:37:00"
+  },
+  {
+    "ticket_id": "T316",
+    "user": {
+      "user_id": "U1308",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T04:55:00"
+  },
+  {
+    "ticket_id": "T317",
+    "user": {
+      "user_id": "U1366",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 400,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 6,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T05:11:00"
+  },
+  {
+    "ticket_id": "T318",
+    "user": {
+      "user_id": "U1192",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3000,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T05:22:00"
+  },
+  {
+    "ticket_id": "T319",
+    "user": {
+      "user_id": "U1290",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T05:32:00"
+  },
+  {
+    "ticket_id": "T320",
+    "user": {
+      "user_id": "U1174",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T05:49:00"
+  },
+  {
+    "ticket_id": "T321",
+    "user": {
+      "user_id": "U1069",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T06:04:00"
+  },
+  {
+    "ticket_id": "T322",
+    "user": {
+      "user_id": "U1136",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3400,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T06:41:00"
+  },
+  {
+    "ticket_id": "T323",
+    "user": {
+      "user_id": "U1306",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T06:55:00"
+  },
+  {
+    "ticket_id": "T324",
+    "user": {
+      "user_id": "U1116",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T07:29:00"
+  },
+  {
+    "ticket_id": "T325",
+    "user": {
+      "user_id": "U1242",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T07:40:00"
+  },
+  {
+    "ticket_id": "T326",
+    "user": {
+      "user_id": "U1147",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T08:14:00"
+  },
+  {
+    "ticket_id": "T327",
+    "user": {
+      "user_id": "U1062",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3300,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T08:37:00"
+  },
+  {
+    "ticket_id": "T328",
+    "user": {
+      "user_id": "U1338",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T08:50:00"
+  },
+  {
+    "ticket_id": "T329",
+    "user": {
+      "user_id": "U1222",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1150,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T09:12:00"
+  },
+  {
+    "ticket_id": "T330",
+    "user": {
+      "user_id": "U1337",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T09:51:00"
+  },
+  {
+    "ticket_id": "T331",
+    "user": {
+      "user_id": "U1175",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 2900,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Closed",
+    "created_at": "2026-11-24T10:24:00"
+  },
+  {
+    "ticket_id": "T332",
+    "user": {
+      "user_id": "U1222",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T11:03:00"
+  },
+  {
+    "ticket_id": "T333",
+    "user": {
+      "user_id": "U1304",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T11:41:00"
+  },
+  {
+    "ticket_id": "T334",
+    "user": {
+      "user_id": "U1175",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T12:19:00"
+  },
+  {
+    "ticket_id": "T335",
+    "user": {
+      "user_id": "U1004",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 7,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T12:34:00"
+  },
+  {
+    "ticket_id": "T336",
+    "user": {
+      "user_id": "U1332",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 3,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T12:56:00"
+  },
+  {
+    "ticket_id": "T337",
+    "user": {
+      "user_id": "U1231",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T13:33:00"
+  },
+  {
+    "ticket_id": "T338",
+    "user": {
+      "user_id": "U1281",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T13:50:00"
+  },
+  {
+    "ticket_id": "T339",
+    "user": {
+      "user_id": "U1295",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T14:27:00"
+  },
+  {
+    "ticket_id": "T340",
+    "user": {
+      "user_id": "U1199",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T14:47:00"
+  },
+  {
+    "ticket_id": "T341",
+    "user": {
+      "user_id": "U1271",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T15:25:00"
+  },
+  {
+    "ticket_id": "T342",
+    "user": {
+      "user_id": "U1337",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T15:43:00"
+  },
+  {
+    "ticket_id": "T343",
+    "user": {
+      "user_id": "U1183",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T15:53:00"
+  },
+  {
+    "ticket_id": "T344",
+    "user": {
+      "user_id": "U1076",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 2350,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T16:24:00"
+  },
+  {
+    "ticket_id": "T345",
+    "user": {
+      "user_id": "U1379",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T16:35:00"
+  },
+  {
+    "ticket_id": "T346",
+    "user": {
+      "user_id": "U1157",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T16:47:00"
+  },
+  {
+    "ticket_id": "T347",
+    "user": {
+      "user_id": "U1344",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T17:23:00"
+  },
+  {
+    "ticket_id": "T348",
+    "user": {
+      "user_id": "U1135",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T18:01:00"
+  },
+  {
+    "ticket_id": "T349",
+    "user": {
+      "user_id": "U1252",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T18:30:00"
+  },
+  {
+    "ticket_id": "T350",
+    "user": {
+      "user_id": "U1128",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T18:54:00"
+  },
+  {
+    "ticket_id": "T351",
+    "user": {
+      "user_id": "U1185",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": -100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T19:19:00"
+  },
+  {
+    "ticket_id": "T352",
+    "user": {
+      "user_id": "U1294",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T19:36:00"
+  },
+  {
+    "ticket_id": "T353",
+    "user": {
+      "user_id": "U1162",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 750,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T20:13:00"
+  },
+  {
+    "ticket_id": "T354",
+    "user": {
+      "user_id": "U1263",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T20:49:00"
+  },
+  {
+    "ticket_id": "T355",
+    "user": {
+      "user_id": "U1027",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T21:06:00"
+  },
+  {
+    "ticket_id": "T356",
+    "user": {
+      "user_id": "U1059",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T21:38:00"
+  },
+  {
+    "ticket_id": "T357",
+    "user": {
+      "user_id": "U1392",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 2050,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T21:59:00"
+  },
+  {
+    "ticket_id": "T358",
+    "user": {
+      "user_id": "U1299",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T22:19:00"
+  },
+  {
+    "ticket_id": "T359",
+    "user": {
+      "user_id": "U1138",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T22:56:00"
+  },
+  {
+    "ticket_id": "T360",
+    "user": {
+      "user_id": "U1194",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T23:17:00"
+  },
+  {
+    "ticket_id": "T361",
+    "user": {
+      "user_id": "U1353",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T23:35:00"
+  },
+  {
+    "ticket_id": "T362",
+    "user": {
+      "user_id": "U1123",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T23:46:00"
+  },
+  {
+    "ticket_id": "T363",
+    "user": {
+      "user_id": "U1259",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-24T23:57:00"
+  },
+  {
+    "ticket_id": "T364",
+    "user": {
+      "user_id": "U1278",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T00:34:00"
+  },
+  {
+    "ticket_id": "T365",
+    "user": {
+      "user_id": "U1138",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 150,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T00:46:00"
+  },
+  {
+    "ticket_id": "T366",
+    "user": {
+      "user_id": "U1026",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T01:20:00"
+  },
+  {
+    "ticket_id": "T367",
+    "user": {
+      "user_id": "U1316",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 3450,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T01:31:00"
+  },
+  {
+    "ticket_id": "T368",
+    "user": {
+      "user_id": "U1189",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 0,
+      "previous_escalations": 1
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T01:49:00"
+  },
+  {
+    "ticket_id": "T369",
+    "user": {
+      "user_id": "U1342",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 7,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T02:17:00"
+  },
+  {
+    "ticket_id": "T370",
+    "user": {
+      "user_id": "U1286",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T02:31:00"
+  },
+  {
+    "ticket_id": "T371",
+    "user": {
+      "user_id": "U1248",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1450,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T02:41:00"
+  },
+  {
+    "ticket_id": "T372",
+    "user": {
+      "user_id": "U1048",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T03:18:00"
+  },
+  {
+    "ticket_id": "T373",
+    "user": {
+      "user_id": "U1354",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1950,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 4,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T03:58:00"
+  },
+  {
+    "ticket_id": "T374",
+    "user": {
+      "user_id": "U1258",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Safety",
+      "amount": 0,
+      "description": "Safety issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Closed",
+    "created_at": "2026-11-25T04:19:00"
+  },
+  {
+    "ticket_id": "T375",
+    "user": {
+      "user_id": "U1384",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T04:43:00"
+  },
+  {
+    "ticket_id": "T376",
+    "user": {
+      "user_id": "U1104",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": true
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T05:20:00"
+  },
+  {
+    "ticket_id": "T377",
+    "user": {
+      "user_id": "U1079",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 350,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 8,
+      "previous_escalations": 2
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T05:33:00"
+  },
+  {
+    "ticket_id": "T378",
+    "user": {
+      "user_id": "U1196",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T06:03:00"
+  },
+  {
+    "ticket_id": "T379",
+    "user": {
+      "user_id": "U1103",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 600,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T06:43:00"
+  },
+  {
+    "ticket_id": "T380",
+    "user": {
+      "user_id": "U1097",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T06:55:00"
+  },
+  {
+    "ticket_id": "T381",
+    "user": {
+      "user_id": "U1140",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 400,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T07:31:00"
+  },
+  {
+    "ticket_id": "T382",
+    "user": {
+      "user_id": "U1223",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T07:52:00"
+  },
+  {
+    "ticket_id": "T383",
+    "user": {
+      "user_id": "U1372",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T08:30:00"
+  },
+  {
+    "ticket_id": "T384",
+    "user": {
+      "user_id": "U1326",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 3,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T08:58:00"
+  },
+  {
+    "ticket_id": "T385",
+    "user": {
+      "user_id": "U1059",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 3,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T09:13:00"
+  },
+  {
+    "ticket_id": "T386",
+    "user": {
+      "user_id": "U1192",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T09:38:00"
+  },
+  {
+    "ticket_id": "T387",
+    "user": {
+      "user_id": "U1266",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 1950,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T10:00:00"
+  },
+  {
+    "ticket_id": "T388",
+    "user": {
+      "user_id": "U1049",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 8,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T10:39:00"
+  },
+  {
+    "ticket_id": "T389",
+    "user": {
+      "user_id": "U1053",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T10:53:00"
+  },
+  {
+    "ticket_id": "T390",
+    "user": {
+      "user_id": "U1244",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 6,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T11:06:00"
+  },
+  {
+    "ticket_id": "T391",
+    "user": {
+      "user_id": "U1035",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Account",
+      "amount": 0,
+      "description": "Account issue (generated)",
+      "account_access_blocked": false
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 6,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T11:35:00"
+  },
+  {
+    "ticket_id": "T392",
+    "user": {
+      "user_id": "U1370",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 450,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T12:06:00"
+  },
+  {
+    "ticket_id": "T393",
+    "user": {
+      "user_id": "U1106",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T12:34:00"
+  },
+  {
+    "ticket_id": "T394",
+    "user": {
+      "user_id": "U1278",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 2,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T13:02:00"
+  },
+  {
+    "ticket_id": "T395",
+    "user": {
+      "user_id": "U1253",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 250,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 5,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T13:26:00"
+  },
+  {
+    "ticket_id": "T396",
+    "user": {
+      "user_id": "U1361",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Payment",
+      "amount": 100,
+      "description": "Payment issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 5,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T13:50:00"
+  },
+  {
+    "ticket_id": "T397",
+    "user": {
+      "user_id": "U1262",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 4,
+      "unresolved_hours": 0,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T14:29:00"
+  },
+  {
+    "ticket_id": "T398",
+    "user": {
+      "user_id": "U1047",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T15:09:00"
+  },
+  {
+    "ticket_id": "T399",
+    "user": {
+      "user_id": "U1400",
+      "user_type": "Driver"
+    },
+    "issue": {
+      "category": "Technical",
+      "amount": 0,
+      "description": "Technical issue (generated)"
+    },
+    "history": {
+      "previous_contacts": 1,
+      "unresolved_hours": 2,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T15:35:00"
+  },
+  {
+    "ticket_id": "T400",
+    "user": {
+      "user_id": "U1391",
+      "user_type": "Rider"
+    },
+    "issue": {
+      "category": "Trip",
+      "amount": 0,
+      "description": "Trip issue (generated)",
+      "trip_completed": true
+    },
+    "history": {
+      "previous_contacts": 0,
+      "unresolved_hours": 1,
+      "previous_escalations": 0
+    },
+    "status": "Open",
+    "created_at": "2026-11-25T16:02:00"
+  }
+]
